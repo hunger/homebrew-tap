@@ -13,23 +13,23 @@ class Verus < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/verus-lang/verus/releases/download/release/0.2026.11.22.1ce6a59/verus-0.2026.11.22.1ce6a59-arm64-macos.zip"
-      sha256 "8efd216b6d104bfa4fe946373fe7d260ad0db613c2c71d074744f1c91eda1e4d"
+      url "https://github.com/verus-lang/verus/releases/download/release/0.2026.11.29.f823b28/verus-0.2026.11.29.f823b28-arm64-macos.zip"
+      sha256 "ba1f2414ad310b244e5ce69d92346cce69f63d03a3ebb74e452f5e064335e45d"
     end
     on_intel do
-      url "https://github.com/verus-lang/verus/releases/download/release/0.2026.11.22.1ce6a59/verus-0.2026.11.22.1ce6a59-x86-macos.zip"
-      sha256 "9833442c8d402f329a1ea2cff0117e77e04009031260d6c88b8c771df1b69982"
+      url "https://github.com/verus-lang/verus/releases/download/release/0.2026.11.29.f823b28/verus-0.2026.11.29.f823b28-x86-macos.zip"
+      sha256 "41e7fc6f9b479404c2b62eaaa3ba3ea818e0b5aa7841afb51cafc5419f2d989c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/verus-lang/verus/releases/download/release/0.2026.11.22.1ce6a59/verus-0.2026.11.22.1ce6a59-arm64-linux.zip"
-      sha256 "69e059e0256cdfd48ce5f65b72b68dc54ac5c40e2878e07195dd87fb2b582c0e"
+      url "https://github.com/verus-lang/verus/releases/download/release/0.2026.11.29.f823b28/verus-0.2026.11.29.f823b28-arm64-linux.zip"
+      sha256 "04d4734090552428266cf1b15435f0b604603c4b9ec02dbb1dd1120e62bc3e09"
     end
     on_intel do
-      url "https://github.com/verus-lang/verus/releases/download/release/0.2026.11.22.1ce6a59/verus-0.2026.11.22.1ce6a59-x86-linux.zip"
-      sha256 "c955d5958877f4f907cce80aa996d4239a481984829d82e325938c7bf242b0db"
+      url "https://github.com/verus-lang/verus/releases/download/release/0.2026.11.29.f823b28/verus-0.2026.11.29.f823b28-x86-linux.zip"
+      sha256 "1cb9ec46bb68674a46697f1abb50b2471eda7bd91604cc5fca616821678acb16"
     end
   end
 
