@@ -5,9 +5,9 @@ class HelixNightly < Formula
   # bottle: x86_64_linux
   # Pinned to a master commit; the version is that commit's UTC date and time.
   # CI builds a Linux x86_64 bottle and hosts it on this tap's GitHub Releases.
-  url "https://github.com/helix-editor/helix/archive/1a3fdfda6dfdda4567af6093a6249bb2bb422fc6.tar.gz"
-  version "2026.11.20.1115"
-  sha256 "3ddacb71bdba836a8600afe2330c913e7b69fe69f3c259b1f5886b9bafc7f8e6"
+  url "https://github.com/helix-editor/helix/archive/ffcec2edeb996a0169ca50e5d3e707cf1a1fb4b4.tar.gz"
+  version "2026.11.30.0630"
+  sha256 "4f6c1557f3c588af4d1f9c985fe70f5e2c1e22bc6a8a99345c7d70afb38b3a9e"
   license "MPL-2.0"
 
   livecheck do
@@ -20,8 +20,8 @@ class HelixNightly < Formula
   end
 
   bottle do
-    root_url "https://github.com/hunger/homebrew-tap/releases/download/helix-nightly-2026.11.20.1115"
-    sha256 cellar: :any, x86_64_linux: "2b270eb4e3eafe702e8d54efa4fd84e594640e5b4777e679eff35322befa92e7"
+    root_url "https://github.com/hunger/homebrew-tap/releases/download/helix-nightly-2026.11.30.0630"
+    sha256 cellar: :any, x86_64_linux: "08514e84f9f9df8118217a494a34c3ff47133f170b9a3664f3a7b3777cc2d243"
   end
 
   depends_on "rust" => :build
