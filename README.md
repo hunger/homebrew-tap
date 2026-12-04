@@ -4,12 +4,12 @@ Homebrew formulae that install prebuilt GitHub release binaries on macOS and Lin
 
 | Formula       | Version               | Last Updated          | Notes                                              |
 |---------------|-----------------------|-----------------------|----------------------------------------------------|
-| [`nvim-nightly`](https://github.com/neovim/neovim) | 0.13.0-dev-2241 | 2026-12-03T07:37:22Z | prebuilt `nightly` release, installed as `nvim-nightly`; coexists with `neovim` |
+| [`nvim-nightly`](https://github.com/neovim/neovim) | 0.13.0-dev-2250 | 2026-12-04T06:52:15Z | prebuilt `nightly` release, installed as `nvim-nightly`; coexists with `neovim` |
+| [`kache`](https://github.com/kunobi-ninja/kache) | 2.5.0 | 2026-12-04T06:52:15Z | musl static binaries on Linux; shell completions |
+| [`release-plz`](https://github.com/release-plz/release-plz) | 0.5.0 | 2026-12-04T06:52:15Z | musl on Linux; no Intel macOS asset, builds from source there |
 | [`helix-nightly`](https://github.com/helix-editor/helix) | 2026.11.30.0630 | 2026-12-02T00:25:18Z | built from a pinned `master` commit, installed as `hx-nightly`; Linux x86_64 bottle hosted on this repo's Releases, other platforms build from source (~2 min) |
 | [`verus`](https://github.com/verus-lang/verus) | 0.2026.11.29.f823b28 | 2026-11-30T15:37:09Z | zip contents in `libexec`, binaries symlinked into `bin`; needs the matching rustup toolchain |
 | [`maki`](https://github.com/tontinton/maki) | 0.7.4 | 2026-11-27T19:30:40Z | musl on Linux; use `brew upgrade`, not `maki update` |
-| [`kache`](https://github.com/kunobi-ninja/kache) | 2.4.0 | 2026-11-26T13:58:34Z | musl static binaries on Linux; shell completions |
-| [`release-plz`](https://github.com/release-plz/release-plz) | 0.4.3 | 2026-11-02T16:18:35Z | musl on Linux; no Intel macOS asset, builds from source there |
 | [`crates-lsp`](https://github.com/MathiasPius/crates-lsp) | 0.4.3 | 2026-09-11T14:51:57Z  | glibc-linked binaries on Linux (no musl upstream)  |
 | [`devbox`](https://codeberg.org/devbox-rs/devbox) | 1.0.1 | 2026-09-11T14:51:57Z  | Linux x86_64 only (sole upstream asset); Codeberg, livecheck via Forgejo API |
 
