@@ -4,7 +4,7 @@ class NvimNightly < Formula
   # bump: fixed-url
   # The `nightly` tag moves every night: the URLs never change, only the
   # version and the checksums do. The version comes from the release notes.
-  version "0.14.0-dev-76"
+  version "0.14.0-dev-81"
   license "Apache-2.0"
 
   livecheck do
@@ -20,22 +20,22 @@ class NvimNightly < Formula
   on_macos do
     on_arm do
       url "https://github.com/neovim/neovim/releases/download/nightly/nvim-macos-arm64.tar.gz"
-      sha256 "1161b45e1fc23623c1aec5c8174e36f1eb6fb5480aff2afad6d4782c79867fc4"
+      sha256 "ea207cc975cdc0ffc39989f31ef7c1e4d0670787b5d04125523b4697b615a47d"
     end
     on_intel do
       url "https://github.com/neovim/neovim/releases/download/nightly/nvim-macos-x86_64.tar.gz"
-      sha256 "914b4f501603c8dedaf18ad0bb0ebb0688e31d10dd7c8673375606fb48953993"
+      sha256 "18f9a61f904756eb80a3774e2d91883a9751d56f20bdfe61c854c411e927e378"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/neovim/neovim/releases/download/nightly/nvim-linux-arm64.tar.gz"
-      sha256 "1ea10e8a3ba3783af9f7d4279071e649c1a66f0560669d3aeda234575b93b282"
+      sha256 "79529354351e59f2b9464afd925a3b86c2447effe592751b35d782b20c83dacf"
     end
     on_intel do
       url "https://github.com/neovim/neovim/releases/download/nightly/nvim-linux-x86_64.tar.gz"
-      sha256 "75b37018dac9d3a99958d1de80f71c43a1d397385b0a3115a7d442305b1a6eee"
+      sha256 "f9da70350a9d0362da6b465b9a4f98d801accf72abad93dbb63fad9a43648b35"
     end
   end
 
