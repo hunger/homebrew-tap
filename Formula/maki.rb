@@ -10,23 +10,23 @@ class Maki < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/tontinton/maki/releases/download/v0.8.2/maki-v0.8.2-aarch64-apple-darwin.tar.gz"
-      sha256 "4594b6ad60707dafd9699e874da49cfb7a8222a57961b4e964a25f98ede059b1"
+      url "https://github.com/tontinton/maki/releases/download/v0.8.3/maki-v0.8.3-aarch64-apple-darwin.tar.gz"
+      sha256 "7f5b1dc101774128432a5d5df8aa68b9953884e290f65a79b246e672c36967ca"
     end
     on_intel do
-      url "https://github.com/tontinton/maki/releases/download/v0.8.2/maki-v0.8.2-x86_64-apple-darwin.tar.gz"
-      sha256 "1c44842d3cd750709852264545c953c67ea495621ae8c071e67751a3cc5a2599"
+      url "https://github.com/tontinton/maki/releases/download/v0.8.3/maki-v0.8.3-x86_64-apple-darwin.tar.gz"
+      sha256 "406d06403774151c27238b3dd26e9e21bca20ae5a0bd1f9d71f5e10b3097deac"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tontinton/maki/releases/download/v0.8.2/maki-v0.8.2-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "1ba0c30ac1c5cfcd2f0d6397f17ca6956bdff04b3b643a2feb430a7fd760a56a"
+      url "https://github.com/tontinton/maki/releases/download/v0.8.3/maki-v0.8.3-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "c86f7148e7f2150f076ccf019aab8156432ce55875c464c25d0c3d6200c74520"
     end
     on_intel do
-      url "https://github.com/tontinton/maki/releases/download/v0.8.2/maki-v0.8.2-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "e7c82eb8221cdc910661a38992b036f0e608b31984b81eabf32b7f40522432d5"
+      url "https://github.com/tontinton/maki/releases/download/v0.8.3/maki-v0.8.3-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "85922f11a5a2b320dde80bab2cd069316b700e57c5854770e28d75e75a4e2bbe"
     end
   end
 
