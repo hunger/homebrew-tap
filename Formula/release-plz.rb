@@ -1,7 +1,7 @@
 class ReleasePlz < Formula
   desc "Publish Rust crates from CI with a Release PR"
   homepage "https://release-plz.dev"
-  version "0.5.0"
+  version "0.5.1"
   license any_of: ["MIT", "Apache-2.0"]
 
   livecheck do
@@ -13,12 +13,12 @@ class ReleasePlz < Formula
   on_macos do
     on_arm do
       url "https://github.com/release-plz/release-plz/releases/download/release-plz-v#{version}/release-plz-aarch64-apple-darwin.tar.gz"
-      sha256 "3100c8bd6790ca95dec730e9282fb76e73d53fa152754cd172dd8a354413c613"
+      sha256 "135562b1500b6479b6d5e732d4fd57a531c1b3ed8ea32657058a48b6c8d417dc"
     end
     on_intel do
       # Upstream publishes no x86_64 macOS binary, so build from source there.
       url "https://github.com/release-plz/release-plz/archive/refs/tags/release-plz-v#{version}.tar.gz"
-      sha256 "f73ab29158ef8ec5aeabddcb6b3b99dc958c1aa59d6418226b2c1567b6886603"
+      sha256 "08cdcbafd2bba3594ee89b150d2c9fd24890604dd6d34f6b246b2e069ac81ba4"
       depends_on "rust" => :build
     end
   end
@@ -26,11 +26,11 @@ class ReleasePlz < Formula
   on_linux do
     on_arm do
       url "https://github.com/release-plz/release-plz/releases/download/release-plz-v#{version}/release-plz-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "0218ec15c0bfba63bc246dfa59715a8993521cc02ee30a7a5e3c10dfe395806a"
+      sha256 "7ac39e46d75866b27b0e5d3d80b6368581bd3823952e699f10a24645707324ab"
     end
     on_intel do
       url "https://github.com/release-plz/release-plz/releases/download/release-plz-v#{version}/release-plz-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "b5f6fe71aad2ea7db874310e796c8c4122fc9a445cc27726cea1e044b6267267"
+      sha256 "a2241ab2e9771020ce93ea1161c390783defc5367edaefa1047efaca092b2403"
     end
   end
 
