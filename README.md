@@ -4,11 +4,11 @@ Homebrew formulae that install prebuilt GitHub release binaries on macOS and Lin
 
 | Formula       | Version               | Last Updated          | Notes                                              |
 |---------------|-----------------------|-----------------------|----------------------------------------------------|
+| [`nvim-nightly`](https://github.com/neovim/neovim) | 0.14.0-dev-146 | 2026-12-29T12:42:00Z | prebuilt `nightly` release, installed as `nvim-nightly`; coexists with `neovim` |
 | [`verus`](https://github.com/verus-lang/verus) | 0.2026.12.27.fb52791 | 2026-12-28T06:50:08Z | zip contents in `libexec`, binaries symlinked into `bin`; needs the matching rustup toolchain |
 | [`kache`](https://github.com/kunobi-ninja/kache) | 2.6.1 | 2026-12-27T18:55:07Z | musl static binaries on Linux; shell completions |
 | [`maki`](https://github.com/tontinton/maki) | 0.8.3 | 2026-12-26T23:43:39Z | musl on Linux; use `brew upgrade`, not `maki update` |
 | [`release-plz`](https://github.com/release-plz/release-plz) | 0.5.1 | 2026-12-26T18:55:28Z | musl on Linux; no Intel macOS asset, builds from source there |
-| [`nvim-nightly`](https://github.com/neovim/neovim) | 0.14.0-dev-119 | 2026-12-26T06:03:37Z | prebuilt `nightly` release, installed as `nvim-nightly`; coexists with `neovim` |
 | [`helix-nightly`](https://github.com/helix-editor/helix) | 2026.11.30.0630 | 2026-12-02T00:25:18Z | built from a pinned `master` commit, installed as `hx-nightly`; Linux x86_64 bottle hosted on this repo's Releases, other platforms build from source (~2 min) |
 | [`crates-lsp`](https://github.com/MathiasPius/crates-lsp) | 0.4.3 | 2026-09-11T14:51:57Z  | glibc-linked binaries on Linux (no musl upstream)  |
 | [`devbox`](https://codeberg.org/devbox-rs/devbox) | 1.0.1 | 2026-09-11T14:51:57Z  | Linux x86_64 only (sole upstream asset); Codeberg, livecheck via Forgejo API |
