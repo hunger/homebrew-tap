@@ -4,7 +4,7 @@ Homebrew formulae that install prebuilt GitHub release binaries on macOS and Lin
 
 | Formula       | Version               | Last Updated          | Notes                                              |
 |---------------|-----------------------|-----------------------|----------------------------------------------------|
-| [`nvim-nightly`](https://github.com/neovim/neovim) | 0.14.0-dev-198 | 2027-01-01T07:05:02Z | prebuilt `nightly` release, installed as `nvim-nightly`; coexists with `neovim` |
+| [`nvim-nightly`](https://github.com/neovim/neovim) | 0.14.0-dev-227 | 2027-01-02T06:36:05Z | prebuilt `nightly` release, installed as `nvim-nightly`; coexists with `neovim` |
 | [`verus`](https://github.com/verus-lang/verus) | 0.2026.12.27.fb52791 | 2026-12-28T06:50:08Z | zip contents in `libexec`, binaries symlinked into `bin`; needs the matching rustup toolchain |
 | [`kache`](https://github.com/kunobi-ninja/kache) | 2.6.1 | 2026-12-27T18:55:07Z | musl static binaries on Linux; shell completions |
 | [`maki`](https://github.com/tontinton/maki) | 0.8.3 | 2026-12-26T23:43:39Z | musl on Linux; use `brew upgrade`, not `maki update` |
